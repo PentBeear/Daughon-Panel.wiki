@@ -1,4 +1,4 @@
-HPanwall Feature set:
+Daughon Panel Feature set:
 
 Native Nextion JSON parser
 
